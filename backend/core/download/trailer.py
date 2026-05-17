@@ -138,7 +138,7 @@ def __update_media_status(
             id=media.id,
             monitor=_monitor,
             status=MonitorStatus.DOWNLOADED,
-            trailer_exists=profile.stop_monitoring,
+            trailer_exists=True,
             downloaded_at=datetime.now(timezone.utc),
         )
         if profile.stop_monitoring:
